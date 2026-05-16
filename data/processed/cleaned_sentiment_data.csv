@@ -1,0 +1,31 @@
+text,sentiment,cleaned_text
+I love this app,positive,ilovethisapp
+Amazing experience with customer support,positive,amazingexperiencewithcustomersupport
+Fast delivery and great packaging,positive,fastdeliveryandgreatpackaging
+Excellent UI and smooth performance,positive,excellentuiandsmoothperformance
+Very satisfied with the service,positive,verysatisfiedwiththeservice
+Best platform I have ever used,positive,bestplatformihaveeverused
+The movie was fantastic,positive,themoviewasfantastic
+Highly recommend this application,positive,highlyrecommendthisapplication
+The product quality is excellent,positive,theproductqualityisexcellent
+Super happy with the purchase,positive,superhappywiththepurchase
+Terrible customer service,negative,terriblecustomerservice
+Worst delivery experience ever,negative,worstdeliveryexperienceever
+I hate this update,negative,ihatethisupdate
+Very disappointing platform,negative,verydisappointingplatform
+The app crashes frequently,negative,theappcrashesfrequently
+Poor quality and slow response,negative,poorqualityandslowresponse
+I am frustrated with this app,negative,iamfrustratedwiththisapp
+This was a waste of money,negative,thiswasawasteofmoney
+The interface is horrible,negative,theinterfaceishorrible
+Worst experience ever,negative,worstexperienceever
+The app is okay,neutral,theappisokay
+Delivery arrived on time,neutral,deliveryarrivedontime
+Nothing special about the platform,neutral,nothingspecialabouttheplatform
+Average user experience,neutral,averageuserexperience
+The service was acceptable,neutral,theservicewasacceptable
+It works as expected,neutral,itworksasexpected
+The movie was average,neutral,themoviewasaverage
+The product is decent,neutral,theproductisdecent
+No major issues found,neutral,nomajorissuesfound
+The update was fine,neutral,theupdatewasfine

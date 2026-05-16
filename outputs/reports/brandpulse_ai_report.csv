@@ -1,0 +1,31 @@
+text,sentiment,Predicted Sentiment,AI Confidence
+I love this app,positive,Positive,63.69
+Amazing experience with customer support,positive,Positive,75.79
+Fast delivery and great packaging,positive,Positive,62.49
+Excellent UI and smooth performance,positive,Positive,57.19
+Very satisfied with the service,positive,Positive,47.54
+Best platform I have ever used,positive,Positive,63.69
+The movie was fantastic,positive,Positive,55.74
+Highly recommend this application,positive,Positive,42.01
+The product quality is excellent,positive,Positive,57.19
+Super happy with the purchase,positive,Positive,82.25
+Terrible customer service,negative,Negative,47.67
+Worst delivery experience ever,negative,Negative,62.49
+I hate this update,negative,Negative,57.19
+Very disappointing platform,negative,Negative,54.13
+The app crashes frequently,negative,Neutral,100.0
+Poor quality and slow response,negative,Negative,47.67
+I am frustrated with this app,negative,Negative,52.67
+This was a waste of money,negative,Negative,42.15
+The interface is horrible,negative,Negative,54.23
+Worst experience ever,negative,Negative,62.49
+The app is okay,neutral,Positive,22.63
+Delivery arrived on time,neutral,Neutral,100.0
+Nothing special about the platform,neutral,Negative,30.89
+Average user experience,neutral,Neutral,100.0
+The service was acceptable,neutral,Positive,31.82
+It works as expected,neutral,Neutral,100.0
+The movie was average,neutral,Neutral,100.0
+The product is decent,neutral,Neutral,100.0
+No major issues found,neutral,Negative,29.6
+The update was fine,neutral,Positive,20.23
