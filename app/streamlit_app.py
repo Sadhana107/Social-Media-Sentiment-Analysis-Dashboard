@@ -21,6 +21,46 @@ st.set_page_config(
 
 analyzer = SentimentIntensityAnalyzer()
 
+TEXT_COLUMN_ALIASES = [
+    "text",
+    "Text",
+    "tweet",
+    "Tweet",
+    "full_text",
+    "Full Text",
+    "content",
+    "Content",
+    "comment",
+    "Comment",
+    "review",
+    "Review",
+    "message",
+    "Message",
+    "caption",
+    "Caption",
+]
+
+
+def find_text_column(df):
+
+    exact_columns = set(df.columns)
+
+    for column in TEXT_COLUMN_ALIASES:
+        if column in exact_columns:
+            return column
+
+    normalized_columns = {
+        str(column).strip().lower().replace(" ", "_"): column
+        for column in df.columns
+    }
+
+    for column in TEXT_COLUMN_ALIASES:
+        key = column.strip().lower().replace(" ", "_")
+        if key in normalized_columns:
+            return normalized_columns[key]
+
+    return None
+
 def predict_sentiment(text):
 
     score = analyzer.polarity_scores(str(text))
@@ -614,10 +654,18 @@ else:
 
         df = pd.read_csv(uploaded_file)
 
+        text_column = find_text_column(df)
+
+        if text_column is None:
+            st.error(
+                "CSV needs a text column such as text, tweet, full_text, content, comment, review, message, or caption."
+            )
+            st.stop()
+
         predictions = []
         confidence_scores = []
 
-        for text in df["text"]:
+        for text in df[text_column].fillna(""):
 
             sentiment, confidence = predict_sentiment(text)
 
