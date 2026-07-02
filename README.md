@@ -158,6 +158,10 @@ Amazing experience
 Delivery was delayed
 ```
 
+The upload flow also accepts common social export text columns such as `tweet`,
+`full_text`, `content`, `comment`, `review`, `message`, and `caption`.
+Reviewed TweetClaw CSV exports work when one of these text columns is present.
+
 ---
 
 # 📈 Dashboard Functionalities
